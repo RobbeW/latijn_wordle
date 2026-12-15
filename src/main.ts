@@ -1,5 +1,6 @@
 import { createApp } from 'vue'
-import Game from './Game.vue'
+import App from './App.vue'
+import './brand.css'
 import './game.css'
 
-createApp(Game).mount('#app')
+createApp(App).mount('#app')

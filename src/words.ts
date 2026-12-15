@@ -13,9 +13,9 @@ function seedRandom(seed) {
 export function getWordOfTheDay() {
   if (location.search) {
     try {
-      const query = atob(location.search.slice(1))
-      if (query.length !== 5) {
-        alert(`Incorrect aantal karakters in jouw gekozen woord. ${defaultMessage}`)
+      const query = atob(location.search.slice(1)).toLowerCase()
+      if (!/^[a-z]{5}$/.test(query)) {
+        alert(`Ongeldig woord in de link. ${defaultMessage}`)
       } else {
         return query
       }
